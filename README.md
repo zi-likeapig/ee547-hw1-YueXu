@@ -37,3 +37,7 @@ cd problem3
 ```
 Output: `output/final_report.json`
 
+## Notes on JSON Outputs
+
+In the homework guidance, some required statistics were listed in the text but did not appear in the provided sample JSON outputs.  
+In such cases, I followed the sample JSON instructionformat strictly, to ensure my final outputs match the given examples and remain consistent.
