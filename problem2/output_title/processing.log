@@ -1,0 +1,13 @@
+[2025-09-16T02:48:15.448215Z] Starting arXiv processing for query: '[ti:transformer]'
+[2025-09-16T02:48:15.572296Z] Fetched 10 results from ArXiv API
+[2025-09-16T02:48:15.572560Z] Processing paper 2103.00112v3
+[2025-09-16T02:48:15.572800Z] Processing paper 2307.01189v2
+[2025-09-16T02:48:15.573030Z] Processing paper 9801033v2
+[2025-09-16T02:48:15.573264Z] Processing paper 0409265v1
+[2025-09-16T02:48:15.573367Z] Processing paper 1011.3947v2
+[2025-09-16T02:48:15.573522Z] Processing paper 1103.0156v5
+[2025-09-16T02:48:15.573735Z] Processing paper 1406.6512v1
+[2025-09-16T02:48:15.573922Z] Processing paper 1510.05025v1
+[2025-09-16T02:48:15.574051Z] Processing paper 1512.00795v2
+[2025-09-16T02:48:15.574259Z] Processing paper 1608.03898v1
+[2025-09-16T02:48:15.580588Z] Completed processing: [10] papers in [0.13] seconds

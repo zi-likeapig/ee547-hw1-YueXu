@@ -1,0 +1,8 @@
+[2025-09-16T02:48:16.158860Z] Starting arXiv processing for query: '[cat:cs.LG AND ti:transformer AND submittedDate:[202301010000 TO 202312312359]]'
+[2025-09-16T02:48:16.350592Z] Fetched 5 results from ArXiv API
+[2025-09-16T02:48:16.350934Z] Processing paper 2307.01189v2
+[2025-09-16T02:48:16.351346Z] Processing paper 2301.13573v1
+[2025-09-16T02:48:16.351745Z] Processing paper 2302.00049v3
+[2025-09-16T02:48:16.352052Z] Processing paper 2311.01906v2
+[2025-09-16T02:48:16.352438Z] Processing paper 2302.14346v1
+[2025-09-16T02:48:16.392854Z] Completed processing: [5] papers in [0.23] seconds

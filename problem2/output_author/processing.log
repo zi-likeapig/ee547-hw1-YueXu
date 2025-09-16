@@ -1,0 +1,6 @@
+[2025-09-16T02:48:14.670417Z] Starting arXiv processing for query: '[au:LeCun]'
+[2025-09-16T02:48:14.792827Z] Fetched 3 results from ArXiv API
+[2025-09-16T02:48:14.793262Z] Processing paper 1006.0448v1
+[2025-09-16T02:48:14.793594Z] Processing paper 1105.5307v1
+[2025-09-16T02:48:14.793891Z] Processing paper 1108.1169v1
+[2025-09-16T02:48:14.836475Z] Completed processing: [3] papers in [0.17] seconds

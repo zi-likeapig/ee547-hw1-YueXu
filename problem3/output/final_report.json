@@ -1,0 +1,933 @@
+{
+  "processing_timestamp": "2025-09-16T03:00:30.327632Z",
+  "documents_processed": 3,
+  "total_words": 1280,
+  "unique_words": 764,
+  "top_100_words": [
+    {
+      "word": "the",
+      "count": 39,
+      "frequency": 0.03046875
+    },
+    {
+      "word": "and",
+      "count": 29,
+      "frequency": 0.02265625
+    },
+    {
+      "word": "of",
+      "count": 24,
+      "frequency": 0.01875
+    },
+    {
+      "word": "a",
+      "count": 23,
+      "frequency": 0.01796875
+    },
+    {
+      "word": "to",
+      "count": 18,
+      "frequency": 0.0140625
+    },
+    {
+      "word": "s",
+      "count": 17,
+      "frequency": 0.01328125
+    },
+    {
+      "word": "in",
+      "count": 16,
+      "frequency": 0.0125
+    },
+    {
+      "word": "000",
+      "count": 15,
+      "frequency": 0.01171875
+    },
+    {
+      "word": "his",
+      "count": 14,
+      "frequency": 0.0109375
+    },
+    {
+      "word": "free",
+      "count": 13,
+      "frequency": 0.01015625
+    },
+    {
+      "word": "articles",
+      "count": 8,
+      "frequency": 0.00625
+    },
+    {
+      "word": "had",
+      "count": 8,
+      "frequency": 0.00625
+    },
+    {
+      "word": "l",
+      "count": 8,
+      "frequency": 0.00625
+    },
+    {
+      "word": "this",
+      "count": 8,
+      "frequency": 0.00625
+    },
+    {
+      "word": "1",
+      "count": 7,
+      "frequency": 0.00546875
+    },
+    {
+      "word": "by",
+      "count": 7,
+      "frequency": 0.00546875
+    },
+    {
+      "word": "e",
+      "count": 7,
+      "frequency": 0.00546875
+    },
+    {
+      "word": "for",
+      "count": 7,
+      "frequency": 0.00546875
+    },
+    {
+      "word": "wikipedia",
+      "count": 7,
+      "frequency": 0.00546875
+    },
+    {
+      "word": "bahasa",
+      "count": 6,
+      "frequency": 0.0046875
+    },
+    {
+      "word": "blacksmith",
+      "count": 6,
+      "frequency": 0.0046875
+    },
+    {
+      "word": "he",
+      "count": 6,
+      "frequency": 0.0046875
+    },
+    {
+      "word": "it",
+      "count": 6,
+      "frequency": 0.0046875
+    },
+    {
+      "word": "n",
+      "count": 6,
+      "frequency": 0.0046875
+    },
+    {
+      "word": "old",
+      "count": 6,
+      "frequency": 0.0046875
+    },
+    {
+      "word": "that",
+      "count": 6,
+      "frequency": 0.0046875
+    },
+    {
+      "word": "was",
+      "count": 6,
+      "frequency": 0.0046875
+    },
+    {
+      "word": "with",
+      "count": 6,
+      "frequency": 0.0046875
+    },
+    {
+      "word": "but",
+      "count": 5,
+      "frequency": 0.00390625
+    },
+    {
+      "word": "english",
+      "count": 5,
+      "frequency": 0.00390625
+    },
+    {
+      "word": "t",
+      "count": 5,
+      "frequency": 0.00390625
+    },
+    {
+      "word": "an",
+      "count": 4,
+      "frequency": 0.003125
+    },
+    {
+      "word": "basa",
+      "count": 4,
+      "frequency": 0.003125
+    },
+    {
+      "word": "be",
+      "count": 4,
+      "frequency": 0.003125
+    },
+    {
+      "word": "came",
+      "count": 4,
+      "frequency": 0.003125
+    },
+    {
+      "word": "domain",
+      "count": 4,
+      "frequency": 0.003125
+    },
+    {
+      "word": "her",
+      "count": 4,
+      "frequency": 0.003125
+    },
+    {
+      "word": "ina",
+      "count": 4,
+      "frequency": 0.003125
+    },
+    {
+      "word": "is",
+      "count": 4,
+      "frequency": 0.003125
+    },
+    {
+      "word": "ng",
+      "count": 4,
+      "frequency": 0.003125
+    },
+    {
+      "word": "no",
+      "count": 4,
+      "frequency": 0.003125
+    },
+    {
+      "word": "not",
+      "count": 4,
+      "frequency": 0.003125
+    },
+    {
+      "word": "now",
+      "count": 4,
+      "frequency": 0.003125
+    },
+    {
+      "word": "one",
+      "count": 4,
+      "frequency": 0.003125
+    },
+    {
+      "word": "or",
+      "count": 4,
+      "frequency": 0.003125
+    },
+    {
+      "word": "sloven",
+      "count": 4,
+      "frequency": 0.003125
+    },
+    {
+      "word": "so",
+      "count": 4,
+      "frequency": 0.003125
+    },
+    {
+      "word": "u",
+      "count": 4,
+      "frequency": 0.003125
+    },
+    {
+      "word": "your",
+      "count": 4,
+      "frequency": 0.003125
+    },
+    {
+      "word": "2",
+      "count": 3,
+      "frequency": 0.00234375
+    },
+    {
+      "word": "ais",
+      "count": 3,
+      "frequency": 0.00234375
+    },
+    {
+      "word": "all",
+      "count": 3,
+      "frequency": 0.00234375
+    },
+    {
+      "word": "as",
+      "count": 3,
+      "frequency": 0.00234375
+    },
+    {
+      "word": "at",
+      "count": 3,
+      "frequency": 0.00234375
+    },
+    {
+      "word": "b",
+      "count": 3,
+      "frequency": 0.00234375
+    },
+    {
+      "word": "deutsch",
+      "count": 3,
+      "frequency": 0.00234375
+    },
+    {
+      "word": "espa",
+      "count": 3,
+      "frequency": 0.00234375
+    },
+    {
+      "word": "every",
+      "count": 3,
+      "frequency": 0.00234375
+    },
+    {
+      "word": "fran",
+      "count": 3,
+      "frequency": 0.00234375
+    },
+    {
+      "word": "hammer",
+      "count": 3,
+      "frequency": 0.00234375
+    },
+    {
+      "word": "him",
+      "count": 3,
+      "frequency": 0.00234375
+    },
+    {
+      "word": "i",
+      "count": 3,
+      "frequency": 0.00234375
+    },
+    {
+      "word": "italiano",
+      "count": 3,
+      "frequency": 0.00234375
+    },
+    {
+      "word": "k",
+      "count": 3,
+      "frequency": 0.00234375
+    },
+    {
+      "word": "man",
+      "count": 3,
+      "frequency": 0.00234375
+    },
+    {
+      "word": "most",
+      "count": 3,
+      "frequency": 0.00234375
+    },
+    {
+      "word": "norsk",
+      "count": 3,
+      "frequency": 0.00234375
+    },
+    {
+      "word": "ol",
+      "count": 3,
+      "frequency": 0.00234375
+    },
+    {
+      "word": "on",
+      "count": 3,
+      "frequency": 0.00234375
+    },
+    {
+      "word": "polski",
+      "count": 3,
+      "frequency": 0.00234375
+    },
+    {
+      "word": "portugu",
+      "count": 3,
+      "frequency": 0.00234375
+    },
+    {
+      "word": "their",
+      "count": 3,
+      "frequency": 0.00234375
+    },
+    {
+      "word": "them",
+      "count": 3,
+      "frequency": 0.00234375
+    },
+    {
+      "word": "use",
+      "count": 3,
+      "frequency": 0.00234375
+    },
+    {
+      "word": "100",
+      "count": 2,
+      "frequency": 0.0015625
+    },
+    {
+      "word": "afrikaans",
+      "count": 2,
+      "frequency": 0.0015625
+    },
+    {
+      "word": "after",
+      "count": 2,
+      "frequency": 0.0015625
+    },
+    {
+      "word": "amp",
+      "count": 2,
+      "frequency": 0.0015625
+    },
+    {
+      "word": "app",
+      "count": 2,
+      "frequency": 0.0015625
+    },
+    {
+      "word": "arm",
+      "count": 2,
+      "frequency": 0.0015625
+    },
+    {
+      "word": "asturianu",
+      "count": 2,
+      "frequency": 0.0015625
+    },
+    {
+      "word": "az",
+      "count": 2,
+      "frequency": 0.0015625
+    },
+    {
+      "word": "bahaso",
+      "count": 2,
+      "frequency": 0.0015625
+    },
+    {
+      "word": "beating",
+      "count": 2,
+      "frequency": 0.0015625
+    },
+    {
+      "word": "binisaya",
+      "count": 2,
+      "frequency": 0.0015625
+    },
+    {
+      "word": "bokm",
+      "count": 2,
+      "frequency": 0.0015625
+    },
+    {
+      "word": "burglar",
+      "count": 2,
+      "frequency": 0.0015625
+    },
+    {
+      "word": "catal",
+      "count": 2,
+      "frequency": 0.0015625
+    },
+    {
+      "word": "commons",
+      "count": 2,
+      "frequency": 0.0015625
+    },
+    {
+      "word": "coordination",
+      "count": 2,
+      "frequency": 0.0015625
+    },
+    {
+      "word": "cymraeg",
+      "count": 2,
+      "frequency": 0.0015625
+    },
+    {
+      "word": "dansk",
+      "count": 2,
+      "frequency": 0.0015625
+    },
+    {
+      "word": "did",
+      "count": 2,
+      "frequency": 0.0015625
+    },
+    {
+      "word": "do",
+      "count": 2,
+      "frequency": 0.0015625
+    },
+    {
+      "word": "eesti",
+      "count": 2,
+      "frequency": 0.0015625
+    },
+    {
+      "word": "esperanto",
+      "count": 2,
+      "frequency": 0.0015625
+    },
+    {
+      "word": "euskara",
+      "count": 2,
+      "frequency": 0.0015625
+    },
+    {
+      "word": "example",
+      "count": 2,
+      "frequency": 0.0015625
+    },
+    {
+      "word": "f",
+      "count": 2,
+      "frequency": 0.0015625
+    },
+    {
+      "word": "further",
+      "count": 2,
+      "frequency": 0.0015625
+    }
+  ],
+  "document_similarity": [
+    {
+      "doc1": "page_1.json",
+      "doc2": "page_2.json",
+      "similarity": 0.017937219730941704
+    },
+    {
+      "doc1": "page_1.json",
+      "doc2": "page_3.json",
+      "similarity": 0.011363636363636364
+    },
+    {
+      "doc1": "page_2.json",
+      "doc2": "page_3.json",
+      "similarity": 0.022636484687083888
+    }
+  ],
+  "top_bigrams": [
+    {
+      "bigram": "000 articles",
+      "count": 6
+    },
+    {
+      "bigram": "of the",
+      "count": 6
+    },
+    {
+      "bigram": "of his",
+      "count": 5
+    },
+    {
+      "bigram": "sloven ina",
+      "count": 4
+    },
+    {
+      "bigram": "the blacksmith",
+      "count": 4
+    },
+    {
+      "bigram": "and so",
+      "count": 3
+    },
+    {
+      "bigram": "by the",
+      "count": 3
+    },
+    {
+      "bigram": "espa ol",
+      "count": 3
+    },
+    {
+      "bigram": "fran ais",
+      "count": 3
+    },
+    {
+      "bigram": "in a",
+      "count": 3
+    },
+    {
+      "bigram": "old man",
+      "count": 3
+    },
+    {
+      "bigram": "portugu s",
+      "count": 3
+    },
+    {
+      "bigram": "this old",
+      "count": 3
+    },
+    {
+      "bigram": "to the",
+      "count": 3
+    },
+    {
+      "bigram": "1 000",
+      "count": 2
+    },
+    {
+      "bigram": "a patient",
+      "count": 2
+    },
+    {
+      "bigram": "a rom",
+      "count": 2
+    },
+    {
+      "bigram": "a t",
+      "count": 2
+    },
+    {
+      "bigram": "afrikaans shqip",
+      "count": 2
+    },
+    {
+      "bigram": "all of",
+      "count": 2
+    },
+    {
+      "bigram": "and the",
+      "count": 2
+    },
+    {
+      "bigram": "asturianu az",
+      "count": 2
+    },
+    {
+      "bigram": "az rbaycanca",
+      "count": 2
+    },
+    {
+      "bigram": "b n-l",
+      "count": 2
+    },
+    {
+      "bigram": "bahasa indonesia",
+      "count": 2
+    },
+    {
+      "bigram": "bahasa melayu",
+      "count": 2
+    },
+    {
+      "bigram": "bahaso minangkabau",
+      "count": 2
+    },
+    {
+      "bigram": "beating of",
+      "count": 2
+    },
+    {
+      "bigram": "blacksmith s",
+      "count": 2
+    },
+    {
+      "bigram": "bokm l",
+      "count": 2
+    },
+    {
+      "bigram": "but with",
+      "count": 2
+    },
+    {
+      "bigram": "catal e",
+      "count": 2
+    },
+    {
+      "bigram": "cymraeg dansk",
+      "count": 2
+    },
+    {
+      "bigram": "e tina",
+      "count": 2
+    },
+    {
+      "bigram": "english espa",
+      "count": 2
+    },
+    {
+      "bigram": "esperanto euskara",
+      "count": 2
+    },
+    {
+      "bigram": "example domain",
+      "count": 2
+    },
+    {
+      "bigram": "galego hrvatski",
+      "count": 2
+    },
+    {
+      "bigram": "had the",
+      "count": 2
+    },
+    {
+      "bigram": "he had",
+      "count": 2
+    },
+    {
+      "bigram": "he toiled",
+      "count": 2
+    },
+    {
+      "bigram": "heavy beating",
+      "count": 2
+    },
+    {
+      "bigram": "hrvatski bahasa",
+      "count": 2
+    },
+    {
+      "bigram": "ina sloven",
+      "count": 2
+    },
+    {
+      "bigram": "ina srpski",
+      "count": 2
+    },
+    {
+      "bigram": "into his",
+      "count": 2
+    },
+    {
+      "bigram": "it was",
+      "count": 2
+    },
+    {
+      "bigram": "kiswahili tatar",
+      "count": 2
+    },
+    {
+      "bigram": "ladin latina",
+      "count": 2
+    },
+    {
+      "bigram": "latina latvie",
+      "count": 2
+    },
+    {
+      "bigram": "latvie u",
+      "count": 2
+    },
+    {
+      "bigram": "lietuvi magyar",
+      "count": 2
+    },
+    {
+      "bigram": "m-g catal",
+      "count": 2
+    },
+    {
+      "bigram": "magyar malagasy",
+      "count": 2
+    },
+    {
+      "bigram": "malagasy bahasa",
+      "count": 2
+    },
+    {
+      "bigram": "melayu bahaso",
+      "count": 2
+    },
+    {
+      "bigram": "n simple",
+      "count": 2
+    },
+    {
+      "bigram": "n-l m-g",
+      "count": 2
+    },
+    {
+      "bigram": "ng vi",
+      "count": 2
+    },
+    {
+      "bigram": "norsk bokm",
+      "count": 2
+    },
+    {
+      "bigram": "nynorsk o",
+      "count": 2
+    },
+    {
+      "bigram": "o zbekcha",
+      "count": 2
+    },
+    {
+      "bigram": "old blacksmith",
+      "count": 2
+    },
+    {
+      "bigram": "polski portugu",
+      "count": 2
+    },
+    {
+      "bigram": "qazaq a",
+      "count": 2
+    },
+    {
+      "bigram": "rbaycanca b",
+      "count": 2
+    },
+    {
+      "bigram": "rk e",
+      "count": 2
+    },
+    {
+      "bigram": "rom n",
+      "count": 2
+    },
+    {
+      "bigram": "shqip asturianu",
+      "count": 2
+    },
+    {
+      "bigram": "simple english",
+      "count": 2
+    },
+    {
+      "bigram": "sinugboanong binisaya",
+      "count": 2
+    },
+    {
+      "bigram": "so it",
+      "count": 2
+    },
+    {
+      "bigram": "srpski srpskohrvatski",
+      "count": 2
+    },
+    {
+      "bigram": "srpskohrvatski suomi",
+      "count": 2
+    },
+    {
+      "bigram": "t rk",
+      "count": 2
+    },
+    {
+      "bigram": "t winaray",
+      "count": 2
+    },
+    {
+      "bigram": "tatar a",
+      "count": 2
+    },
+    {
+      "bigram": "the heavy",
+      "count": 2
+    },
+    {
+      "bigram": "the young",
+      "count": 2
+    },
+    {
+      "bigram": "this domain",
+      "count": 2
+    },
+    {
+      "bigram": "ti ng",
+      "count": 2
+    },
+    {
+      "bigram": "tina cymraeg",
+      "count": 2
+    },
+    {
+      "bigram": "to be",
+      "count": 2
+    },
+    {
+      "bigram": "to do",
+      "count": 2
+    },
+    {
+      "bigram": "u lietuvi",
+      "count": 2
+    },
+    {
+      "bigram": "vi t",
+      "count": 2
+    },
+    {
+      "bigram": "was the",
+      "count": 2
+    },
+    {
+      "bigram": "with a",
+      "count": 2
+    },
+    {
+      "bigram": "your reading",
+      "count": 2
+    },
+    {
+      "bigram": "000 000",
+      "count": 1
+    },
+    {
+      "bigram": "000 2",
+      "count": 1
+    },
+    {
+      "bigram": "000 art",
+      "count": 1
+    },
+    {
+      "bigram": "000 artigos",
+      "count": 1
+    },
+    {
+      "bigram": "000 artikel",
+      "count": 1
+    },
+    {
+      "bigram": "000 deutsch",
+      "count": 1
+    },
+    {
+      "bigram": "000 hase",
+      "count": 1
+    },
+    {
+      "bigram": "000 italiano",
+      "count": 1
+    },
+    {
+      "bigram": "000 voci",
+      "count": 1
+    },
+    {
+      "bigram": "051 000",
+      "count": 1
+    },
+    {
+      "bigram": "056 000",
+      "count": 1
+    }
+  ],
+  "top_trigrams": [],
+  "readability": {
+    "avg_sentence_length": 34.5945945945946,
+    "avg_word_length": 5.009375,
+    "complexity_score": 173.29729729729732
+  }
+}

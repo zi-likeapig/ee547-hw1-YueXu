@@ -1,0 +1,8 @@
+[2025-09-16T02:48:13.941711Z] Starting arXiv processing for query: '[cat:cs.LG]'
+[2025-09-16T02:48:14.091687Z] Fetched 5 results from ArXiv API
+[2025-09-16T02:48:14.092153Z] Processing paper 9905014v1
+[2025-09-16T02:48:14.092599Z] Processing paper 9905015v1
+[2025-09-16T02:48:14.092998Z] Processing paper 0001004v1
+[2025-09-16T02:48:14.093212Z] Processing paper 0002006v1
+[2025-09-16T02:48:14.093486Z] Processing paper 0009001v3
+[2025-09-16T02:48:14.098476Z] Completed processing: [5] papers in [0.16] seconds

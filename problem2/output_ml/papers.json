@@ -1,0 +1,108 @@
+[
+  {
+    "arxiv_id": "9905014v1",
+    "title": "Hierarchical Reinforcement Learning with the MAXQ Value Function Decomposition",
+    "authors": [
+      "Thomas G. Dietterich"
+    ],
+    "abstract": "This paper presents the MAXQ approach to hierarchical reinforcement learning based on decomposing the target Markov decision process (MDP) into a hierarchy of smaller MDPs and decomposing the value function of the target MDP into an additive combination of the value functions of the smaller MDPs. The paper defines the MAXQ hierarchy, proves formal results on its representational power, and establishes five conditions for the safe use of state abstractions. The paper presents an online model-free learning algorithm, MAXQ-Q, and proves that it converges wih probability 1 to a kind of locally-optimal policy known as a recursively optimal policy, even in the presence of the five kinds of state abstraction. The paper evaluates the MAXQ representation and MAXQ-Q through a series of experiments in three domains and shows experimentally that MAXQ-Q (with state abstractions) converges to a recursively optimal policy much faster than flat Q learning. The fact that MAXQ learns a representation of the value function has an important benefit: it makes it possible to compute and execute an improved, non-hierarchical policy via a procedure similar to the policy improvement step of policy iteration. The paper demonstrates the effectiveness of this non-hierarchical execution experimentally. Finally, the paper concludes with a comparison to related work and a discussion of the design tradeoffs in hierarchical reinforcement learning.",
+    "categories": [
+      "cs.LG",
+      "I.2.6"
+    ],
+    "published": "1999-05-21T14:26:07Z",
+    "updated": "1999-05-21T14:26:07Z",
+    "abstract_stats": {
+      "total_words": 216,
+      "unique_words": 111,
+      "total_sentences": 7,
+      "avg_words_per_sentence": 30.857142857142858,
+      "avg_word_length": 5.574074074074074
+    }
+  },
+  {
+    "arxiv_id": "9905015v1",
+    "title": "State Abstraction in MAXQ Hierarchical Reinforcement Learning",
+    "authors": [
+      "Thomas G. Dietterich"
+    ],
+    "abstract": "Many researchers have explored methods for hierarchical reinforcement learning (RL) with temporal abstractions, in which abstract actions are defined that can perform many primitive actions before terminating. However, little is known about learning with state abstractions, in which aspects of the state space are ignored. In previous work, we developed the MAXQ method for hierarchical RL. In this paper, we define five conditions under which state abstraction can be combined with the MAXQ value function decomposition. We prove that the MAXQ-Q learning algorithm converges under these conditions and show experimentally that state abstraction is important for the successful application of MAXQ-Q learning.",
+    "categories": [
+      "cs.LG",
+      "I.2.6"
+    ],
+    "published": "1999-05-21T14:49:39Z",
+    "updated": "1999-05-21T14:49:39Z",
+    "abstract_stats": {
+      "total_words": 102,
+      "unique_words": 65,
+      "total_sentences": 5,
+      "avg_words_per_sentence": 20.4,
+      "avg_word_length": 5.852941176470588
+    }
+  },
+  {
+    "arxiv_id": "0001004v1",
+    "title": "Multiplicative Algorithm for Orthgonal Groups and Independent Component Analysis",
+    "authors": [
+      "Toshinao Akuzawa"
+    ],
+    "abstract": "The multiplicative Newton-like method developed by the author et al. is extended to the situation where the dynamics is restricted to the orthogonal group. A general framework is constructed without specifying the cost function. Though the restriction to the orthogonal groups makes the problem somewhat complicated, an explicit expression for the amount of individual jumps is obtained. This algorithm is exactly second-order-convergent. The global instability inherent in the Newton method is remedied by a Levenberg-Marquardt-type variation. The method thus constructed can readily be applied to the independent component analysis. Its remarkable performance is illustrated by a numerical simulation.",
+    "categories": [
+      "cs.LG",
+      "G.1.6"
+    ],
+    "published": "2000-01-07T06:20:53Z",
+    "updated": "2000-01-07T06:20:53Z",
+    "abstract_stats": {
+      "total_words": 98,
+      "unique_words": 68,
+      "total_sentences": 8,
+      "avg_words_per_sentence": 12.25,
+      "avg_word_length": 6.091836734693878
+    }
+  },
+  {
+    "arxiv_id": "0002006v1",
+    "title": "Multiplicative Nonholonomic/Newton -like Algorithm",
+    "authors": [
+      "Toshinao Akuzawa",
+      "Noboru Murata"
+    ],
+    "abstract": "We construct new algorithms from scratch, which use the fourth order cumulant of stochastic variables for the cost function. The multiplicative updating rule here constructed is natural from the homogeneous nature of the Lie group and has numerous merits for the rigorous treatment of the dynamics. As one consequence, the second order convergence is shown. For the cost function, functions invariant under the componentwise scaling are choosen. By identifying points which can be transformed to each other by the scaling, we assume that the dynamics is in a coset space. In our method, a point can move toward any direction in this coset. Thus, no prewhitening is required.",
+    "categories": [
+      "cs.LG",
+      "G.1.6"
+    ],
+    "published": "2000-02-09T06:44:28Z",
+    "updated": "2000-02-09T06:44:28Z",
+    "abstract_stats": {
+      "total_words": 108,
+      "unique_words": 76,
+      "total_sentences": 7,
+      "avg_words_per_sentence": 15.428571428571429,
+      "avg_word_length": 5.12962962962963
+    }
+  },
+  {
+    "arxiv_id": "0009001v3",
+    "title": "Complexity analysis for algorithmically simple strings",
+    "authors": [
+      "Andrei N. Soklakov"
+    ],
+    "abstract": "Given a reference computer, Kolmogorov complexity is a well defined function on all binary strings. In the standard approach, however, only the asymptotic properties of such functions are considered because they do not depend on the reference computer. We argue that this approach can be more useful if it is refined to include an important practical case of simple binary strings. Kolmogorov complexity calculus may be developed for this case if we restrict the class of available reference computers. The interesting problem is to define a class of computers which is restricted in a {\\it natural} way modeling the real-life situation where only a limited class of computers is physically available to us. We give an example of what such a natural restriction might look like mathematically, and show that under such restrictions some error terms, even logarithmic in complexity, can disappear from the standard complexity calculus. Keywords: Kolmogorov complexity; Algorithmic information theory.",
+    "categories": [
+      "cs.LG",
+      "E.4; F.2; I.2"
+    ],
+    "published": "2000-09-05T18:54:58Z",
+    "updated": "2002-02-26T01:51:09Z",
+    "abstract_stats": {
+      "total_words": 153,
+      "unique_words": 95,
+      "total_sentences": 7,
+      "avg_words_per_sentence": 21.857142857142858,
+      "avg_word_length": 5.4183006535947715
+    }
+  }
+]

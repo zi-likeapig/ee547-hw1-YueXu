@@ -1,0 +1,74 @@
+[
+  {
+    "url": "http://httpbin.org/status/200",
+    "status_code": 200,
+    "response_time_ms": 324.0239550000297,
+    "content_length": 0,
+    "word_count": 0,
+    "timestamp": "2025-09-16T02:41:01.301935Z",
+    "error": null
+  },
+  {
+    "url": "http://httpbin.org/delay/2",
+    "status_code": 200,
+    "response_time_ms": 3018.0429580000236,
+    "content_length": 325,
+    "word_count": null,
+    "timestamp": "2025-09-16T02:41:04.320186Z",
+    "error": null
+  },
+  {
+    "url": "http://httpbin.org/status/404",
+    "status_code": 404,
+    "response_time_ms": 0.0,
+    "content_length": 0,
+    "word_count": null,
+    "timestamp": "2025-09-16T02:41:04.487599Z",
+    "error": "HTTP Error 404: NOT FOUND"
+  },
+  {
+    "url": "http://httpbin.org/json",
+    "status_code": 200,
+    "response_time_ms": 166.30063700006303,
+    "content_length": 429,
+    "word_count": null,
+    "timestamp": "2025-09-16T02:41:04.654073Z",
+    "error": null
+  },
+  {
+    "url": "http://httpbin.org/html",
+    "status_code": 200,
+    "response_time_ms": 2378.061506999984,
+    "content_length": 3741,
+    "word_count": 638,
+    "timestamp": "2025-09-16T02:41:07.032350Z",
+    "error": null
+  },
+  {
+    "url": "https://www.example.com",
+    "status_code": 200,
+    "response_time_ms": 227.7312850000044,
+    "content_length": 1256,
+    "word_count": 158,
+    "timestamp": "2025-09-16T02:41:07.261099Z",
+    "error": null
+  },
+  {
+    "url": "http://httpbin.org/status/500",
+    "status_code": 500,
+    "response_time_ms": 0.0,
+    "content_length": 0,
+    "word_count": null,
+    "timestamp": "2025-09-16T02:41:08.184773Z",
+    "error": "HTTP Error 500: INTERNAL SERVER ERROR"
+  },
+  {
+    "url": "http://invalid.url.that.does.not.exist.com",
+    "status_code": null,
+    "response_time_ms": 0.0,
+    "content_length": 0,
+    "word_count": null,
+    "timestamp": "2025-09-16T02:41:08.325156Z",
+    "error": "<urlopen error [Errno -2] Name or service not known>"
+  }
+]
